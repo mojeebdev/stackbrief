@@ -4,7 +4,7 @@
 
 **Evaluating StackBrief for Build Week?** Follow the [judge-ready evaluation guide](JUDGES.md) for a reproducible path from clone to scan to source-cited pre-change brief.
 
-[GitHub](https://github.com/mojeebdev/stackbrief) · [npm](https://www.npmjs.com/package/@blindspotlab/stackbrief) · [Project home](https://stackbrief.peerfix.dev) · [Launch post](https://x.com/MojeebMotion/status/2078447946782163291?s=20)
+[GitHub](https://github.com/mojeebdev/stackbrief) · [npm](https://www.npmjs.com/package/@blindspotlab/stackbrief) · [Project home](https://stackbrief.peerfix.dev) · [Launch post](https://x.com/mojeebdev/status/2078447946782163291?s=20)
 
 StackBrief is an open-source, local-first CLI for understanding a repository before changing it. It turns observable source structure—files, imports, routes, services, databases, dependencies, and external APIs—into a concise architectural brief with file and line evidence.
 
@@ -163,7 +163,7 @@ If StackBrief earns a place in your workflow, please star the repository and lea
 
 ## Built by
 
-StackBrief is built by [Mojeeb Titilayo](https://mojeeb.xyz), an AI Product Engineer and founder of [BlindspotLab](https://blindspotlab.xyz)—a historian turned builder who has shipped 30+ products across AI, developer tools, SaaS, and Web3. Follow [@MojeebMotion](https://x.com/MojeebMotion) on X.
+StackBrief is built by [Mojeeb Titilayo](https://mojeeb.xyz), an AI Product Engineer and founder of [BlindspotLab](https://blindspotlab.xyz)—a historian turned builder who has shipped 30+ products across AI, developer tools, SaaS, and Web3. Follow [@mojeebdev](https://x.com/mojeebdev) on X.
 
 ## License
 
