@@ -218,7 +218,13 @@ export default async function HomePage() {
 
         <footer className="site-footer">
           <div className="wrap footer-top">
-            <div><a className="brand footer-brand" href="#top"><BrandMark /><span>StackBrief</span></a><p>The architectural brief before a code change.</p></div>
+            <div><a className="brand footer-brand" href="#top"><BrandMark /><span>StackBrief</span></a><p>The architectural brief before a code change.</p>
+              {/* StackBrief's Arcapush listing. The badge is an SVG drawn by arcapush.com (dark version); the image
+                  loads with no referrer, and the link keeps its referrer so Arcapush can count the visits. */}
+              <a href="https://arcapush.com/startup/developer-tools/stackbrief" target="_blank" rel="noopener" style={{ display: "inline-block", marginTop: "1.1rem", lineHeight: 0 }}>
+                <img src="https://arcapush.com/badge/product/stackbrief?theme=dark" alt="StackBrief on Arcapush" height={28} loading="lazy" referrerPolicy="no-referrer" style={{ display: "block", height: 28, width: "auto" }} />
+              </a>
+            </div>
             <div className="footer-links">
               <div><p>Find it</p><a href={GITHUB} target="_blank" rel="noreferrer">GitHub</a><a href={NPM} target="_blank" rel="noreferrer">npm</a><a href="/evaluate">Evaluate StackBrief</a><a href="https://stackbrief.peerfix.dev" target="_blank" rel="noreferrer">Project home</a></div>
               <div><p>OpenAI ecosystem</p><a href="https://chatgpt.com" target="_blank" rel="noreferrer">ChatGPT</a><a href="https://openai.com/codex/" target="_blank" rel="noreferrer">Codex</a><a href="https://openai.com" target="_blank" rel="noreferrer">OpenAI</a><a href="https://devpost.com" target="_blank" rel="noreferrer">Devpost</a></div>
