@@ -6,6 +6,8 @@
 
 [GitHub](https://github.com/mojeebdev/stackbrief) · [npm](https://www.npmjs.com/package/@blindspotlab/stackbrief) · [Project home](https://stackbrief.peerfix.dev) · [Launch post](https://x.com/mojeebdev/status/2078447946782163291?s=20)
 
+[![StackBrief on Arcapush](https://arcapush.com/badge/product/stackbrief)](https://arcapush.com/startup/developer-tools/stackbrief)
+
 StackBrief is an open-source, local-first CLI for understanding a repository before changing it. It turns observable source structure—files, imports, routes, services, databases, dependencies, and external APIs—into a concise architectural brief with file and line evidence.
 
 It is designed for the moment between identifying a likely file and making the first edit. The brief helps a developer or coding agent see the shape of a change; it does not make the change or decide whether the change is correct.
